@@ -1,0 +1,45 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+env/
+venv/
+.env
+
+# --------------------
+# Model / Data files
+# --------------------
+
+Data/
+*.bin
+*.pt
+*.pkl
+
+# --------------------
+# Node / Frontend
+# --------------------
+node_modules/
+dist/
+
+# --------------------
+# Logs & temp
+# --------------------
+*.log
+*.tmp
+
+# --------------------
+# OS / Editor
+# --------------------
+.DS_Store
+Thumbs.db
+.vscode/
+
+# --------------------
+# Secrets
+# --------------------
+.env
