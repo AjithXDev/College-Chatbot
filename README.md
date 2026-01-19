@@ -13,7 +13,7 @@ This project is a college chatbot system developed to assist students and visito
 - Saves time for students and administrative staff  
 - Provides information at any time without manual support  
 - Improves accessibility to commonly requested college details  
-- Suitable for academic and institutional use  
+- Suitable for academic and institutional use.
 
 ## Problem Solved
 Traditional enquiry systems require manual handling and are time-consuming. This project addresses the issue by automating the response process and ensuring consistent information delivery for frequently asked college-related questions.
